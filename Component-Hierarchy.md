@@ -7,6 +7,8 @@
         * `Footer`
 
 ***
+## NavBar
+
 * `NavBar`
     * `Components`
         * `SessionsControllerContainer` + `SessionButtons` 
