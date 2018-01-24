@@ -1,3 +1,5 @@
+# Component Hierarchy
+
 * Root
     * App
         * MainPage
