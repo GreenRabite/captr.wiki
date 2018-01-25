@@ -2,8 +2,8 @@
 
 * `Root`
     * `App`
-        * `MainPage`
         * `NavBar`
+        * `MainPage`
         * `Footer`
 
 ***
