@@ -1,6 +1,6 @@
 # Sample State
 
-This page is a snapshot of what we may expect the store state to be at any given time. This state tree has been scrubbed and normalized o keep our application logic simple.
+This page is a snapshot of what we may expect the store state to be at any given time. This state tree has been scrubbed and normalized to keep our application logic simple.
 
 ```
 {
