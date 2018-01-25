@@ -67,7 +67,9 @@ This page is a snapshot of what we may expect the store state to be at any given
       }
     }
     ui: {
-      loading: true/false
+      loading: true/false,
+      sorting: binary,
+      searchTerm: "Corgis"
     },
     errors: {
       login: ["Incorrect username/password combination"],
@@ -78,6 +80,7 @@ This page is a snapshot of what we may expect the store state to be at any given
     session: {
       id: 1,
       username: 'Rabite',
+      current_user: true
     }
   }
 }
