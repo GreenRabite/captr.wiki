@@ -1,2 +1,6 @@
-**captur** is an image hosting website suite that aims to make the world smaller, one picture at a time. It will allow both amateur and professional photographers to share their work and comment on others. 
+Welcome to the official **captur** wiki!
+
+Live site is not currently up but will be in a few weeks. For now, feel free to browse and enjoy the contents of this wiki.
+
+**captur** is an image hosting website suite that aims to make the world smaller, one picture at a time. It will allow both amateur and professional photographers to share their work and comment on others. It is a clone of the popular photo sharing website, _Flickr_ and will implement many of its popular features once the clone is fully fleshed out.
 
