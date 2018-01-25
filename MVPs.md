@@ -5,7 +5,8 @@
 1. [ ] New account creation, login, guest/demo login, and authentication
 2. [ ] Production level README
 3. [ ] Site hosked on Heroku
-4. [ ] Users will be able to like, comment, and even favorite their favorite photos and albums in a very seamless environment.
+4. [ ] Users will be able to like, comment, and even favorite their favorite photos and albums in a seamless environment. Users will also have the ability to upload and delete their own pictures. They will not be able to delete other users' pictures unless they have admin status. Users can have many photos, albums, and comments.
+5. [ ] Albums 
 
 * Flickr
 * Photos
