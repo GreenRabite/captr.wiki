@@ -63,5 +63,19 @@
         title: 'portrait'
       }
     }
+    ui: {
+      loading: true/false
+    },
+    errors: {
+      login: ["Incorrect username/password combination"],
+      photoForm: ["Title/Description can't be blank!", "No photo selected!"],
+      albumForm: ["Title/Body can't be blank!"],
+      commentForm: ["Body can't be blank!"]
+    },
+    session: {
+      id: 1,
+      username: 'Rabite',
+    }
   }
+}
 ```
