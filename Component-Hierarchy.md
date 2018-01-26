@@ -19,12 +19,6 @@
             * `UserNav`
     * State: `Session`
 
+***
+## Photos
 
-
-NavBar
-Components:
-SessionButtonsContainer
-SessionButtons
-UserNavContainer
-UserNav
-State: session
