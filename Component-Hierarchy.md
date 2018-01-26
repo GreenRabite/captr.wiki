@@ -2,7 +2,7 @@
 
 ![component hierarchy](https://graphics.stanford.edu/papers/webviz/figs/euc.gif)
 
-React is a great tool used in the front end by breaking down an application into smaller manageable pieces called `components`. This chart is meant to help build a visual component hierarchy tree to quickly show how the React components in this project is structured. 
+`React` is a great tool used in the front end by breaking down an application into smaller manageable pieces called `components`. This chart is meant to help build a visual component hierarchy tree to quickly show how the `React` components in this project is structured. 
 
 * `Root`
     * `App`
