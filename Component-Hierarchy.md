@@ -9,6 +9,15 @@
 **Note**: All other components are rendered inside of `MainPage` 
 
 ***
+## Users
+
+***
+## Photos
+
+***
+## Albums
+
+***
 ## NavBar
 
 * `NavBar`
@@ -20,5 +29,5 @@
     * State: `Session`
 
 ***
-## Photos
+## Tags
 
