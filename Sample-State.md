@@ -1,6 +1,6 @@
 # Sample State
 
-![sample state](https://raw.githubusercontent.com/stanleycyang/Newsby/master/docs/imgs/workshop/l5/redux.png)
+![Sample State](http://blog-assets.risingstack.com/2016/Jan/react_best_practices-1453211146748.png)
 
 This page is a snapshot of what we may expect the store state to be at any given time. This state tree has been scrubbed and normalized to keep our application logic simple.
 
