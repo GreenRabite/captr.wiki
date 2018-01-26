@@ -10,6 +10,7 @@
 6. [ ] Comments will belong to one user and one photo.
 7. [ ] Tags will belong to a photo. 
 8. [ ] Photo will belong to a user and an album. Photo will have many tags and many comments.
-**BONUS**
+
+# **BONUS**
 9. [ ] Users will be able to favorite their favorite albums and photos. Photos and albums can be favorite by each user only once.
 10. [ ] Users can follow other users.
