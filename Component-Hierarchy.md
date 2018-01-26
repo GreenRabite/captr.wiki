@@ -6,12 +6,25 @@
         * `MainPage`
         * `Footer`
 
+**Note**: All other components are rendered inside of `MainPage` 
+
 ***
 ## NavBar
 
 * `NavBar`
     * `Components`
-        * `SessionsControllerContainer` + `SessionButtons` 
-            * State: `session`
+        * `SessionButtonsContainer` 
+            * `SessionButtons`
+        * `UserNavContainer`
+            * `UserNav`
+    * State: `Session`
 
-**Note**: All other components are rendered inside of `MainPage` 
+
+
+NavBar
+Components:
+SessionButtonsContainer
+SessionButtons
+UserNavContainer
+UserNav
+State: session
