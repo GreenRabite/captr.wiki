@@ -1,5 +1,7 @@
 # Sample State
 
+![sample state](https://raw.githubusercontent.com/stanleycyang/Newsby/master/docs/imgs/workshop/l5/redux.png)
+
 This page is a snapshot of what we may expect the store state to be at any given time. This state tree has been scrubbed and normalized to keep our application logic simple.
 
 ```
