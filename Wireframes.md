@@ -19,7 +19,7 @@ Wireframes are a important tool in the planning process allowing the designers a
 ![New Session](https://i.imgur.com/1rlVxak.png)
 
 
-`NewSession` Page (Conditional. Will redirect to `PicturesIndex` if sign on already)
+*`NewSession` Page (Conditional. Will redirect to `PicturesIndex` if sign on already)
     * Clear modal on screen
     * Will redirect to here if no current user and they try to add `Photo` / `Album`
     * Logged in users cannot access this page
@@ -27,7 +27,7 @@ Wireframes are a important tool in the planning process allowing the designers a
 ![New User](https://i.imgur.com/aIEmzWc.png)
 
 
-`NewUser` Page (Conditional. Will redirect to `PicturesIndex` if sign on already)
+*`NewUser` Page (Conditional. Will redirect to `PicturesIndex` if sign on already)
     * Clear modal on screen
     * Logged in users cannot access this page
 
