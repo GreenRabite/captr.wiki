@@ -7,12 +7,12 @@ Wireframes are a important tool in the planning process allowing the designers a
 ![Home Root Page](https://i.imgur.com/Be5TnyL.png)
 
 NavBar (Conditional Show if Current User exists)
-* Site Logo
-* SearchBar
-* SearchBarIndex
-* SearchBarIndexItems
-* New Session Button (Sign In)
-* New User Button (Sign Up)
+    * Site Logo
+    * SearchBar
+        * SearchBarIndex
+            * SearchBarIndexItems
+    * New Session Button (Sign In)
+    * New User Button (Sign Up)
 
 ## Session Forms
 
