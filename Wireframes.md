@@ -2,7 +2,7 @@
 
 ## Home Page
 
-![Home Root Page](https://imgur.com/Be5TnyL)
+![Home Root Page](https://i.imgur.com/Be5TnyL.png)
 
 ## Session Forms
 
