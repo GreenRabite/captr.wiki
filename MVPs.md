@@ -7,12 +7,11 @@
 1. [ ] New account creation, login, guest/demo login, and authentication
 2. [ ] Production level README
 3. [ ] Site hosked on Heroku
-4. [ ] Users will be able to like, comment, and even favorite their favorite photos and albums in a seamless environment. Users will also have the ability to upload and delete their own pictures and create their own albums. They will not be able to delete other users' pictures unless they have admin status. Users can have many photos, albums, and comments.
-5. [ ] Albums will store many photos and will belong to a user. 
-6. [ ] Comments will belong to one user and one photo.
-7. [ ] Tags will belong to a photo. 
-8. [ ] Photo will belong to a user and an album. Photo will have many tags and many comments.
+4. [ ] Albums will store many photos and will belong to a user. 
+5. [ ] Comments will belong to one user and one photo.
+6. [ ] Tags will belong to a photo. 
+7. [ ] Photo will belong to a user and an album. Photo will have many tags and many comments.
 
 # **BONUS**
-9. [ ] Users will be able to favorite their favorite albums and photos. Photos and albums can be favorite by each user only once.
-10. [ ] Users can follow other users.
+8. [ ] Users will be able to favorite their favorite albums and photos. Photos and albums can be favorite by each user only once.
+9. [ ] Users can follow other users.
