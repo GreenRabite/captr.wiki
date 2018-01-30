@@ -7,7 +7,8 @@
 | `id`             | Integer   | not null, primary key     |
 | `username`       | String    | not null, indexed, unique |
 | `email`          | String    | not null, indexed, unique |
-| `profile_img`    | String    | not null                  |
+| `first_name`     | String    | not null,                 |
+| `profile_img`    | String    | optional                  |
 | `password_digest`| String    | not null                  |
 | `session_token`  | String    | not null, indexed, unique |
 | `created_at`     | Datetime  | not null                  |
