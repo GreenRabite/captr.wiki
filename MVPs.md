@@ -6,7 +6,7 @@
 
 1. [ ] New account creation, login, guest/demo login, and authentication
 2. [ ] Production level README
-3. [ ] Site hosked on Heroku
+3. [X] Site hosked on Heroku
 4. [ ] Albums will store many photos and will belong to a user. 
 5. [ ] Comments will belong to one user and one photo.
 6. [ ] Tags will belong to a photo. 
